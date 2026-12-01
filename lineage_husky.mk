@@ -6,7 +6,6 @@
 
 # Inherit some common stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
-TARGET_DISABLE_EPPE := true
 
 # Inherit device configuration
 DEVICE_CODENAME := husky
